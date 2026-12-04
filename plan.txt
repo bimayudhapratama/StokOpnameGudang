@@ -1,0 +1,7 @@
+rapihkan style css
+scan sudah selesai, belum di tes. 
+buat export data. perbaiki kode untuk export data.
+
+buat halaman baru "dashboard" berisikan laporan, dan sistem keputusan lokasi rak berdasarkan jenis mesin. beri warna barang yang tidak sesuai lokasi rak dari generate SK.
+perbaiki style scan untuk handphone
+perbaiki style halaman opname dan tambah aksi hapus opname
